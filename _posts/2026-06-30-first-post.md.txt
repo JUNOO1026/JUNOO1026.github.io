@@ -1,0 +1,14 @@
+---
+title: "GitHub 블로그 시작하기"
+date: 2026-06-30 22:30:00 +0900
+
+categories: [Blog]
+
+tags: [GitHub, Chirpy]
+---
+
+오늘 GitHub 블로그를 만들었다.
+
+```python
+print("Hello World")
+```
